@@ -1,0 +1,25 @@
+# Environment & secrets
+.env
+*.env
+
+# Virtual environments
+venv/
+venv312/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+uagents_core.log
+
+# Keypair files (sensitive!)
+legacyforge_keypair.txt
+
+# Bittensor model files
+*.pt

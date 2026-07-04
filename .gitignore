@@ -1,0 +1,13 @@
+.env
+*.env
+venv/
+venv312/
+__pycache__/
+*.pyc
+.DS_Store
+*.log
+node_modules/
+WALLETS.txt
+legacyforge_keypair.txt
+*.pt
+.env.example
